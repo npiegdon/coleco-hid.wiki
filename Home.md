@@ -1,0 +1,1 @@
+Check out the [Bill of Materials](bom) to build your own ColecoHID.
